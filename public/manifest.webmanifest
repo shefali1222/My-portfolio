@@ -1,0 +1,16 @@
+{
+  "name": "Shefali Priya — Executive Portfolio",
+  "short_name": "Shefali Priya",
+  "description": "Procurement · Category Management · Business Operations",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
