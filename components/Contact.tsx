@@ -19,7 +19,7 @@ export function Contact() {
         <Reveal delay={0.1}>
           <p className="text-muted max-w-xl mx-auto mb-12">
             Open to Procurement Analyst, Category Executive, and Business Operations Analyst
-            roles across Delhi NCR, Bangalore, and Kolkata.
+            roles across Delhi NCR and Kolkata.
           </p>
         </Reveal>
 
